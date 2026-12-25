@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "c_nm_thz": 299792.458,
+  "target_grid": {
+    "start_nm": 1530.0,
+    "stop_nm": 1565.0,
+    "num_points": 351
+  },
+  "spec": {
+    "max_excess_loss_db": 0.5,
+    "max_imbalance_db": 1.0
+  },
+  "audit_rules": {
+    "min_power": -0.0001,
+    "max_total_power": 1.02
+  },
+  "sweeps": [
+    {
+      "coupler_id": "coupler_01",
+      "file": "sweeps/coupler_01.csv",
+      "gap_nm": 200,
+      "coupling_length_um": 9.0,
+      "axis_type": "wavelength_nm"
+    },
+    {
+      "coupler_id": "coupler_02",
+      "file": "sweeps/coupler_02.csv",
+      "gap_nm": 200,
+      "coupling_length_um": 10.5,
+      "axis_type": "frequency_THz"
+    },
+    {
+      "coupler_id": "coupler_03",
+      "file": "sweeps/coupler_03.csv",
+      "gap_nm": 200,
+      "coupling_length_um": 8.9,
+      "axis_type": "frequency_THz"
+    },
+    {
+      "coupler_id": "coupler_04",
+      "file": "sweeps/coupler_04.csv",
+      "gap_nm": 210,
+      "coupling_length_um": 10.1,
+      "axis_type": "wavelength_um"
+    },
+    {
+      "coupler_id": "coupler_05",
+      "file": "sweeps/coupler_05.csv",
+      "gap_nm": 210,
+      "coupling_length_um": 12.8,
+      "axis_type": "wavelength_nm"
+    },
+    {
+      "coupler_id": "coupler_06",
+      "file": "sweeps/coupler_06.csv",
+      "gap_nm": 220,
+      "coupling_length_um": 11.4,
+      "axis_type": "frequency_THz"
+    },
+    {
+      "coupler_id": "coupler_07",
+      "file": "sweeps/coupler_07.csv",
+      "gap_nm": 220,
+      "coupling_length_um": 11.5,
+      "axis_type": "wavelength_nm"
+    },
+    {
+      "coupler_id": "coupler_08",
+      "file": "sweeps/coupler_08.csv",
+      "gap_nm": 220,
+      "coupling_length_um": 9.5,
+      "axis_type": "wavelength_um"
+    },
+    {
+      "coupler_id": "coupler_09",
+      "file": "sweeps/coupler_09.csv",
+      "gap_nm": 190,
+      "coupling_length_um": 8.0,
+      "axis_type": "frequency_THz"
+    },
+    {
+      "coupler_id": "coupler_10",
+      "file": "sweeps/coupler_10.csv",
+      "gap_nm": 190,
+      "coupling_length_um": 7.2,
+      "axis_type": "wavelength_nm"
+    },
+    {
+      "coupler_id": "coupler_11",
+      "file": "sweeps/coupler_11.csv",
+      "gap_nm": 230,
+      "coupling_length_um": 12.8,
+      "axis_type": "frequency_THz"
+    },
+    {
+      "coupler_id": "coupler_12",
+      "file": "sweeps/coupler_12.csv",
+      "gap_nm": 230,
+      "coupling_length_um": 15.0,
+      "axis_type": "wavelength_nm"
+    },
+    {
+      "coupler_id": "coupler_13",
+      "file": "sweeps/coupler_13.csv",
+      "gap_nm": 240,
+      "coupling_length_um": 14.4,
+      "axis_type": "wavelength_um"
+    },
+    {
+      "coupler_id": "coupler_14",
+      "file": "sweeps/coupler_14.csv",
+      "gap_nm": 240,
+      "coupling_length_um": 14.4,
+      "axis_type": "frequency_THz"
+    },
+    {
+      "coupler_id": "coupler_15",
+      "file": "sweeps/coupler_15.csv",
+      "gap_nm": 215,
+      "coupling_length_um": 10.7,
+      "axis_type": "wavelength_nm"
+    },
+    {
+      "coupler_id": "coupler_16",
+      "file": "sweeps/coupler_16.csv",
+      "gap_nm": 205,
+      "coupling_length_um": 9.55,
+      "axis_type": "frequency_THz"
+    },
+    {
+      "coupler_id": "coupler_17",
+      "file": "sweeps/coupler_17.csv",
+      "gap_nm": 225,
+      "coupling_length_um": 12.1,
+      "axis_type": "wavelength_um"
+    },
+    {
+      "coupler_id": "coupler_18",
+      "file": "sweeps/coupler_18.csv",
+      "gap_nm": 195,
+      "coupling_length_um": 8.5,
+      "axis_type": "wavelength_nm"
+    },
+    {
+      "coupler_id": "coupler_19",
+      "file": "sweeps/coupler_19.csv",
+      "gap_nm": 235,
+      "coupling_length_um": 13.6,
+      "axis_type": "frequency_THz"
+    },
+    {
+      "coupler_id": "coupler_20",
+      "file": "sweeps/coupler_20.csv",
+      "gap_nm": 215,
+      "coupling_length_um": 10.75,
+      "axis_type": "wavelength_nm"
+    }
+  ]
+}

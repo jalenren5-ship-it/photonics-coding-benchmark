@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "description": "Synthetic 10-stage cascaded silicon waveguide interferometer network for thermo-optic computational spectrometer layout optimization.",
+  "waveguide": {
+    "lambda0_nm": 1550.0,
+    "n_eff0": 2.45,
+    "n_g": 4.2,
+    "loss_db_per_cm": 1.8
+  },
+  "wavelength_grid": {
+    "start_nm": 1525.0,
+    "stop_nm": 1575.0,
+    "num_points": 501
+  },
+  "couplers": [
+    {
+      "index": 0,
+      "theta0_rad": 0.936723,
+      "dispersion_rad_per_nm": 0.007407,
+      "insertion_loss_db": 0.0876
+    },
+    {
+      "index": 1,
+      "theta0_rad": 0.884885,
+      "dispersion_rad_per_nm": 0.005575,
+      "insertion_loss_db": 0.1408
+    },
+    {
+      "index": 2,
+      "theta0_rad": 0.761232,
+      "dispersion_rad_per_nm": 0.00778,
+      "insertion_loss_db": 0.0977
+    },
+    {
+      "index": 3,
+      "theta0_rad": 0.970108,
+      "dispersion_rad_per_nm": 0.005749,
+      "insertion_loss_db": 0.0892
+    },
+    {
+      "index": 4,
+      "theta0_rad": 0.80114,
+      "dispersion_rad_per_nm": 0.010781,
+      "insertion_loss_db": 0.1717
+    },
+    {
+      "index": 5,
+      "theta0_rad": 0.89181,
+      "dispersion_rad_per_nm": 0.010376,
+      "insertion_loss_db": 0.1599
+    },
+    {
+      "index": 6,
+      "theta0_rad": 0.775346,
+      "dispersion_rad_per_nm": 0.008987,
+      "insertion_loss_db": 0.1517
+    },
+    {
+      "index": 7,
+      "theta0_rad": 0.767746,
+      "dispersion_rad_per_nm": 0.00709,
+      "insertion_loss_db": 0.1342
+    },
+    {
+      "index": 8,
+      "theta0_rad": 0.714897,
+      "dispersion_rad_per_nm": 0.010795,
+      "insertion_loss_db": 0.1642
+    },
+    {
+      "index": 9,
+      "theta0_rad": 0.701824,
+      "dispersion_rad_per_nm": 0.007908,
+      "insertion_loss_db": 0.0844
+    },
+    {
+      "index": 10,
+      "theta0_rad": 0.811124,
+      "dispersion_rad_per_nm": 0.004019,
+      "insertion_loss_db": 0.1433
+    }
+  ],
+  "stages": [
+    {
+      "stage_index": 0,
+      "upper_length_um": 187.004,
+      "lower_length_um": 150.004
+    },
+    {
+      "stage_index": 1,
+      "upper_length_um": 194.993,
+      "lower_length_um": 133.993
+    },
+    {
+      "stage_index": 2,
+      "upper_length_um": 258.179,
+      "lower_length_um": 155.179
+    },
+    {
+      "stage_index": 3,
+      "upper_length_um": 322.092,
+      "lower_length_um": 173.092
+    },
+    {
+      "stage_index": 4,
+      "upper_length_um": 350.761,
+      "lower_length_um": 139.761
+    },
+    {
+      "stage_index": 5,
+      "upper_length_um": 427.003,
+      "lower_length_um": 144.003
+    },
+    {
+      "stage_index": 6,
+      "upper_length_um": 524.562,
+      "lower_length_um": 157.562
+    },
+    {
+      "stage_index": 7,
+      "upper_length_um": 616.089,
+      "lower_length_um": 153.089
+    },
+    {
+      "stage_index": 8,
+      "upper_length_um": 735.186,
+      "lower_length_um": 158.186
+    },
+    {
+      "stage_index": 9,
+      "upper_length_um": 874.345,
+      "lower_length_um": 165.345
+    }
+  ],
+  "phase_levels_rad": [
+    0.0,
+    2.0943951024,
+    4.1887902048
+  ],
+  "num_active_electrodes": 4,
+  "baseline_3electrode_layout": [
+    1,
+    4,
+    7
+  ],
+  "max_lag_nm": 10.0
+}

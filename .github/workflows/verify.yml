@@ -1,0 +1,43 @@
+name: Verify Photonics Coding Benchmark
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify-python:
+    name: Reference Solutions & Pytest Suite
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install scientific dependencies
+        run: pip install numpy==1.26.4 scipy==1.13.1 pytest==8.3.2
+      - name: Run all reference solutions and automated verifiers
+        run: python scripts/run_all_benchmarks.py
+
+  verify-docker:
+    name: Dockerized End-to-End Task Execution
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        task:
+          - task_01_peano_smatrix_opt
+          - task_02_spectral_reconstruction
+          - task_03_coupler_sweep_qa
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build task Docker image
+        run: docker build -t bench-${{ matrix.task }} tasks/${{ matrix.task }}
+      - name: Execute reference solution & pytest inside container
+        run: |
+          docker run --rm \
+            -v "${{ github.workspace }}/tasks/${{ matrix.task }}/solution:/solution:ro" \
+            -v "${{ github.workspace }}/tasks/${{ matrix.task }}/tests:/tests:ro" \
+            bench-${{ matrix.task }} \
+            bash -lc "python /solution/solve.py && pytest -v /tests/test_outputs.py"
